@@ -1,0 +1,31 @@
+<Application x:Class="Cleanup.Desktop.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Application.Resources>
+    <Style TargetType="Window">
+      <Setter Property="FontFamily" Value="Microsoft YaHei UI"/>
+      <Setter Property="FontSize" Value="14"/>
+      <Setter Property="Foreground" Value="#17243B"/>
+      <Setter Property="Background" Value="#F1F4F9"/>
+    </Style>
+    <Style TargetType="Button">
+      <Setter Property="Padding" Value="15,9"/><Setter Property="Margin" Value="3"/>
+      <Setter Property="Background" Value="#225CD8"/><Setter Property="Foreground" Value="White"/>
+      <Setter Property="BorderThickness" Value="0"/><Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template">
+        <Setter.Value><ControlTemplate TargetType="Button">
+          <Border x:Name="Shell" Background="{TemplateBinding Background}" CornerRadius="7" Padding="{TemplateBinding Padding}">
+            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Shell" Property="Opacity" Value="0.85"/></Trigger>
+            <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Shell" Property="Opacity" Value="0.45"/></Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate></Setter.Value>
+      </Setter>
+    </Style>
+    <Style TargetType="TextBox"><Setter Property="Margin" Value="0,5,0,11"/><Setter Property="Padding" Value="9,7"/><Setter Property="BorderBrush" Value="#CED7E4"/><Setter Property="Background" Value="White"/></Style>
+    <Style TargetType="ComboBox"><Setter Property="Margin" Value="0,5,0,11"/><Setter Property="Padding" Value="7"/><Setter Property="BorderBrush" Value="#CED7E4"/><Setter Property="Background" Value="White"/></Style>
+    <Style TargetType="TabControl"><Setter Property="Background" Value="White"/><Setter Property="BorderBrush" Value="#DBE3EE"/></Style>
+    <Style TargetType="TabItem"><Setter Property="Padding" Value="22,11"/><Setter Property="Foreground" Value="#607086"/><Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="Foreground" Value="#225CD8"/><Setter Property="FontWeight" Value="SemiBold"/></Trigger></Style.Triggers></Style>
+    <Style TargetType="DataGrid"><Setter Property="AutoGenerateColumns" Value="False"/><Setter Property="IsReadOnly" Value="True"/><Setter Property="CanUserAddRows" Value="False"/><Setter Property="SelectionMode" Value="Single"/><Setter Property="RowHeight" Value="44"/><Setter Property="EnableRowVirtualization" Value="True"/><Setter Property="EnableColumnVirtualization" Value="True"/><Setter Property="GridLinesVisibility" Value="None"/><Setter Property="RowBackground" Value="White"/><Setter Property="AlternatingRowBackground" Value="#F5F8FC"/><Setter Property="BorderBrush" Value="#DEE5EF"/></Style>
+  </Application.Resources>
+</Application>
